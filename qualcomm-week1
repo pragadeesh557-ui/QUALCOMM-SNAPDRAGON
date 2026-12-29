@@ -1,0 +1,48 @@
+
+print("QUALCOMM SNAPDRAGON AI LAB")
+print("WEEK 1 - BASELINE ASSESSMENT")
+
+# 1. Basic Computer Knowledge
+print("\n1. COMPUTER BASICS")
+print("Hardware: Physical parts of a computer")
+print("Software: Programs that run on a computer")
+
+# 2. Operating System
+print("\n2. OPERATING SYSTEM")
+print("Operating System: Windows")
+print("It manages hardware, software and files.")
+
+# 3. Basic System Information
+import platform
+
+print("\n3. SYSTEM INFORMATION")
+print("Computer Name:", platform.node())
+print("Operating System:", platform.system())
+print("OS Version:", platform.version())
+print("Processor:", platform.processor())
+
+# 4. File and Folder Management
+import os
+
+print("\n4. FILE MANAGEMENT")
+folder = "Qualcomm_Practice"
+
+if not os.path.exists(folder):
+    os.mkdir(folder)
+    print("Practice folder created successfully.")
+else:
+    print("Practice folder already exists.")
+
+# 5. Baseline Learning Results
+print("\n5. WEEK 1 LEARNING")
+topics = [
+    "Computer Hardware and Software",
+    "Operating System Basics",
+    "File and Folder Management",
+    "Command Line Basics"
+]
+
+for topic in topics:
+    print("-", topic)
+
+print("\nWeek 1 Baseline Assessment Completed!")
